@@ -9,7 +9,7 @@
 # 更新するときは、上げてからテストを通して、通った版を書き直すこと。
 
 fastapi==0.163.1
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 sqlalchemy==2.1.8
 pydantic==2.14.3
 python-multipart==0.0.34
